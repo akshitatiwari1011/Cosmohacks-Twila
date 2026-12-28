@@ -35,4 +35,7 @@ Earlier prototypes created on lovable, bubble and bolt are acknowledged as part 
 **Purpose**
 Twila explores how accessible AI interfaces can support everyday self-reflection and wellbeing without replacing human care or professional healthcare.
 
+**How Twila Supports Students**
+Student life involves more than academics. Balancing schoolwork, responsibilities, relationships, and personal expectations can make it difficult for students to find time to reflect on their wellbeing. Twila aims to address this by offering students an accessible space to express their thoughts, track their moods, maintain a journal, and engage in supportive conversations. By encouraging self-awareness and making everyday reflection easier, Twila hopes to help students better understand their emotional wellbeing while navigating the challenges of student life.
+
 Built for **Cosmo Hacks 2026**.
